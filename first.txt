@@ -3,3 +3,4 @@ second
 add, commit, status
 remove
 status
+diff
