@@ -2,3 +2,4 @@ gitの練習
 second
 add, commit, status
 remove
+status
